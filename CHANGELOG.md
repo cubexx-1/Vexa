@@ -1,0 +1,13 @@
+# Changelog
+
+## 0.1.3 (26 December 2026)
+- **Phone remote:** launch your games from your phone on the same Wi-Fi, locked with a PIN
+- **Import from Bloxstrap, Fishstrap and Voidstrap:** FastFlags, mods, font and Discord settings in one click
+- **CPU core limit:** choose how many CPU threads Roblox can use
+- **8 new fonts**, **animated backgrounds** (Network, Aurora, Silk, Stars) and a hover glow on panels
+- **Graphics → Performance:** dedicated GPU, fullscreen optimizations, Lag-free mode and priority in one place
+- **1x anti-aliasing** option
+- **Fixed:** you can delete pinned Roblox versions; switching tabs no longer flashes; the toast no longer hides under panels
+
+## 0.1.2 and earlier
+The first versions, shared before auto-update existed. Install 0.1.3 once by hand and Vexa updates itself from then on.
