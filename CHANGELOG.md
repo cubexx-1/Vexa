@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.4 (27 December 2026)
+- **High performance power plan:** while Roblox runs, Windows switches from Balanced or Power saver to High performance, then back when Roblox closes (Graphics → Performance)
+
 ## 0.1.3 (26 December 2026)
 - **Phone remote:** launch your games from your phone on the same Wi-Fi, locked with a PIN
 - **Import from Bloxstrap, Fishstrap and Voidstrap:** FastFlags, mods, font and Discord settings in one click
