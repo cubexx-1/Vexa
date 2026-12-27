@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.5 (27 December 2026)
+- **Removed the Roblox icon feature:** Roblox kept overwriting the custom icon a second after it was set, so it never held reliably
+
 ## 0.1.4 (27 December 2026)
 - **High performance power plan:** while Roblox runs, Windows switches from Balanced or Power saver to High performance, then back when Roblox closes (Graphics → Performance)
 
