@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.7 (28 December 2026)
+- **Fixed the blank screen on open:** the launcher sometimes started with an empty window because it waited on background event listeners before drawing. The UI now shows as soon as your settings load
+
+## 0.1.6 (27 December 2026)
+- **Close all:** one button stops every running instance at once (Launch, shown when more than one is running)
+
 ## 0.1.5 (27 December 2026)
 - **Removed the Roblox icon feature:** Roblox kept overwriting the custom icon a second after it was set, so it never held reliably
 
