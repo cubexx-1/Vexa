@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 (28 December 2026)
+- **Fixed a blank screen:** a duplicate entry in your recent-servers history could crash the whole window to black. Duplicates are no longer recorded, and the list now renders safely
+- One panel hitting an error can no longer blank the entire app — it shows an error with a Reload button instead
+
 ## 0.1.7 (28 December 2026)
 - **Fixed the blank screen on open:** the launcher sometimes started with an empty window because it waited on background event listeners before drawing. The UI now shows as soon as your settings load
 
